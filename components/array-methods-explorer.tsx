@@ -50,7 +50,7 @@ export default function ArrayMethodsExplorer() {
     <div className="grid gap-8 md:grid-cols-[350px_1fr] lg:grid-cols-[400px_1fr]">
       <div className="space-y-4">
         <div className="rounded-lg border border-zinc-200 bg-white p-4 dark:border-zinc-800 dark:bg-zinc-900/50">
-          <h2 className="mb-4 text-lg font-semibold text-js-600">{t.playground.title}</h2>
+          <h2 className="mb-4 text-lg font-semibold text-js-900 dark:text-js-400">{t.playground.title}</h2>
 
           <div className="relative mb-4">
             <Search className="absolute left-2.5 top-2.5 h-4 w-4 text-zinc-400 dark:text-zinc-500" />
@@ -164,7 +164,7 @@ export default function ArrayMethodsExplorer() {
       <div className="space-y-6">
         <Card className="border-zinc-200 p-6 dark:border-zinc-800">
           <div className="mb-4 flex items-center gap-2 flex-wrap">
-            <h2 className="text-2xl font-bold font-mono text-js-600">
+            <h2 className="text-2xl font-bold font-mono text-js-900 dark:text-js-400">
               {selectedMethod.name}()
             </h2>
             <span className="rounded-full bg-js-100 px-2 py-1 text-xs font-medium text-js-900 dark:bg-js-600/20 dark:text-js-400">
@@ -178,7 +178,7 @@ export default function ArrayMethodsExplorer() {
           <p className="mb-4 text-zinc-700 dark:text-zinc-300">{t.methods[selectedMethod.name]?.description}</p>
 
           <div className="mb-4">
-            <h3 className="mb-2 font-semibold text-js-600">{t.common.syntax}</h3>
+            <h3 className="mb-2 font-semibold text-js-900 dark:text-js-400">{t.common.syntax}</h3>
             <div className="rounded-md bg-zinc-100 p-3 font-mono text-sm text-zinc-800 dark:bg-zinc-800 dark:text-zinc-200">
               <pre className="language-javascript">
                 <code dangerouslySetInnerHTML={{
@@ -189,7 +189,7 @@ export default function ArrayMethodsExplorer() {
           </div>
 
           <div>
-            <h3 className="mb-2 font-semibold text-js-600">{t.common.example}</h3>
+            <h3 className="mb-2 font-semibold text-js-900 dark:text-js-400">{t.common.example}</h3>
             <div className="rounded-md bg-zinc-100 p-4 font-mono text-sm text-zinc-800 dark:bg-zinc-800 dark:text-zinc-200">
               <pre className="language-javascript whitespace-pre-wrap">
                 <code dangerouslySetInnerHTML={{
@@ -200,7 +200,7 @@ export default function ArrayMethodsExplorer() {
           </div>
 
           <div className="mt-4">
-            <h3 className="mb-2 font-semibold text-js-600">{t.common.result}</h3>
+            <h3 className="mb-2 font-semibold text-js-900 dark:text-js-400">{t.common.result}</h3>
             <div className="rounded-md bg-js-100 p-4 font-mono text-sm text-js-900 dark:bg-js-600/10 dark:text-js-400">
               <pre className="whitespace-pre-wrap">{selectedMethod.result}</pre>
             </div>

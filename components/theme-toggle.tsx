@@ -25,8 +25,8 @@ export function ThemeToggle() {
       className="h-9 w-9 bg-white dark:bg-gray-900"
       onClick={() => setTheme(theme === "dark" ? "light" : "dark")}
     >
-      <Sun className="h-5 w-5 rotate-0 scale-100 text-yellow-600 transition-all dark:rotate-90 dark:scale-0 dark:text-yellow-400" />
-      <Moon className="absolute h-5 w-5 rotate-90 scale-0 text-yellow-600 transition-all dark:rotate-0 dark:scale-100 dark:text-yellow-400" />
+      <Sun className="h-5 w-5 rotate-0 scale-100 text-yellow-700 transition-all dark:rotate-90 dark:scale-0 dark:text-yellow-400" />
+      <Moon className="absolute h-5 w-5 rotate-90 scale-0 text-yellow-700 transition-all dark:rotate-0 dark:scale-100 dark:text-yellow-400" />
       <span className="sr-only">Toggle theme</span>
     </Button>
   )

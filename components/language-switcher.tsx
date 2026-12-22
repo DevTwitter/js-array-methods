@@ -18,7 +18,7 @@ export function LanguageSwitcher() {
           size="icon"
           className="h-9 w-9 bg-white dark:bg-gray-900"
         >
-          <Globe className="h-5 w-5 text-yellow-600 dark:text-yellow-400" />
+          <Globe className="h-5 w-5 text-yellow-700 dark:text-yellow-400" />
           <span className="sr-only">Switch language</span>
         </Button>
       </DropdownMenuTrigger>
@@ -31,7 +31,7 @@ export function LanguageSwitcher() {
           >
             <span className="text-lg">{lang.flag}</span>
             <span>{lang.name}</span>
-            {language === lang.code && <span className="ml-auto text-yellow-600 dark:text-yellow-400">✓</span>}
+            {language === lang.code && <span className="ml-auto text-yellow-700 dark:text-yellow-400">✓</span>}
           </DropdownMenuItem>
         ))}
       </DropdownMenuContent>

@@ -58,7 +58,7 @@ export default function CodePlayground({ method }: CodePlaygroundProps) {
   return (
     <div className="space-y-4">
       <div className="flex items-center justify-between">
-        <h3 className="font-semibold text-js-600">{t.playground.interactivePlayground}</h3>
+        <h3 className="font-semibold text-js-900 dark:text-js-400">{t.playground.interactivePlayground}</h3>
         <div className="flex gap-2">
           <Button
             variant="outline"
@@ -96,7 +96,7 @@ export default function CodePlayground({ method }: CodePlaygroundProps) {
             />
 
       <div>
-        <h3 className="mb-2 font-semibold text-js-600">{t.common.output}</h3>
+        <h3 className="mb-2 font-semibold text-js-900 dark:text-js-400">{t.common.output}</h3>
         <div
           className={`rounded-md p-4 font-mono text-sm ${error
               ? "bg-red-50 text-red-800 dark:bg-red-900/20 dark:text-red-300"
